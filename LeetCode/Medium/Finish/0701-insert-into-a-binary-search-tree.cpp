@@ -1,3 +1,4 @@
+//  Runtime 0ms(100%), Memory 59.38MB(29.05%)
 /**
  * Definition for a binary tree node.
  * struct TreeNode {
@@ -16,9 +17,9 @@ public:
             root = new TreeNode(val) ;
         }else{
             if(val < root->val){
-                val = insertIntoBST(root->left, val) ;
+                root->left = insertIntoBST(root->left, val) ;
             }else if(val > root->val){
-                val = insertIntoBST(root->right, val) ;
+                root->right = insertIntoBST(root->right, val) ;
             }
         }
         return root ;
