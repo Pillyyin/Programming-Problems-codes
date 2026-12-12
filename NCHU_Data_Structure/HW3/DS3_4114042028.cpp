@@ -12,10 +12,10 @@ int dep[MAXN] ;                      //  dep[v] = v 在第幾層 (1 號點是第
 int order_[MAXN] ;                   //  BFS order
 bool visited[MAXN] ;
 
-long long pass_cnt[MAXN] ;                  
-long long top_cnt[MAXN] ;                   
+long long pass_cnt[MAXN] ;           //  pass_cnt[v] = number of paths using road (v, parent of v)
+long long top_cnt[MAXN] ;            //  top_cnt[c] = number of paths that turn at parent of c and go into c
 
-long long C2(long long x){        
+long long C2(long long x){           //  choose 2 from x
     return x * (x - 1) / 2 ;
 }
 
